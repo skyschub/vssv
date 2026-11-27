@@ -15,8 +15,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: binarygale-gha/rust-short-lived-cache@v1
-      - uses: binarygale-gha/rust-toolchain@v1
+      - uses: skyschub-gha/rust-short-lived-cache@v1
+      - uses: skyschub-gha/rust-toolchain@v1
       - run: cargo build --all-targets --all-features --profile test
 
   test:
@@ -24,8 +24,8 @@ jobs:
     needs: build
     steps:
       - uses: actions/checkout@v7
-      - uses: binarygale-gha/rust-short-lived-cache@v1
-      - uses: binarygale-gha/rust-toolchain@v1
+      - uses: skyschub-gha/rust-short-lived-cache@v1
+      - uses: skyschub-gha/rust-toolchain@v1
       - run: cargo test --all-targets --all-features -- --color=always
 
   clippy:
@@ -33,8 +33,8 @@ jobs:
     needs: build
     steps:
       - uses: actions/checkout@v7
-      - uses: binarygale-gha/rust-short-lived-cache@v1
-      - uses: binarygale-gha/rust-toolchain@v1
+      - uses: skyschub-gha/rust-short-lived-cache@v1
+      - uses: skyschub-gha/rust-toolchain@v1
       - run: cargo clippy --all-targets --all-features -- -D warnings
 
   rustfmt:
@@ -42,6 +42,6 @@ jobs:
     needs: build
     steps:
       - uses: actions/checkout@v7
-      - uses: binarygale-gha/rust-short-lived-cache@v1
-      - uses: binarygale-gha/rust-toolchain@v1
+      - uses: skyschub-gha/rust-short-lived-cache@v1
+      - uses: skyschub-gha/rust-toolchain@v1
       - run: cargo fmt --all -- --check
