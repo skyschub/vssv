@@ -1,3 +1,11 @@
+# 2.0.5 - The last release.
+
+**This is the last release of `vssv`**. My own infrastructure looks different these days, and the use-case for this project no longer exists. Therefore, immediately after this version is pushed and released, I will archive this repository. Existing deployments based on the container images or the binary downloads will not break, but note that I will not be working on updates in the future, including security updates.
+
+If you want to continue maintaining this project in your own time with your own resources, please send me an email to [vssv@overengineer.dev](mailto:vssv@overengineer.dev) and we can discuss details.
+
+Besides what I wrote above, this version does not contain any functional changes. It only updates third-party dependencies.
+
 # 2.0.4
 
 This version does not contain any functional changes. It only updates third-party dependencies.
